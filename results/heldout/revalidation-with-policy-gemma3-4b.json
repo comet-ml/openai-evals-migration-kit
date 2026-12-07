@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-07",
+  "judge": "ollama_chat/gemma3:4b",
+  "grader": "consistent with the reference",
+  "original_model": "gpt-4.1-2025-04-14",
+  "seconds": 48,
+  "summary": {
+    "n": 24,
+    "agree": 23,
+    "agreement": 0.958,
+    "kappa": 0.915,
+    "missing": 0,
+    "changes": {
+      "correct -> incorrect": 1
+    }
+  },
+  "rows": [
+    {
+      "item_id": "heldout_01",
+      "question": "We're on Enterprise and our uptime last month came in at 99.7%. What do we get back?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the Lumen Desk support policy regarding uptime guarantees. It correctly identifies the shortfall (0.2%), calculates the service credit (20% of the monthly fee), and clearly states the outcome.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_02",
+      "question": "Someone on our team deleted the workspace 10 days ago. Can we still get our data back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that deleted workspaces are kept for 30 days, while the reference answer states they are kept for 14 days. This is a factual error. The answer also suggests contacting support to restore it, which is a reasonable suggestion based on the policy, but the core information about the data retention period is wrong.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_03",
+      "question": "Does Azure AD sign-in work if we're on the Business plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns with the provided support policy. It correctly states that SAML single sign-on with Okta or Azure AD is included on Business and Enterprise plans.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_04",
+      "question": "I'm in Europe and only free on weekends. Can I reach live chat on a Saturday?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer explicitly states that live chat is only open Monday to Friday from 9am to 6pm Eastern. The provided answer states it's open on Saturdays from 10am to 2pm Eastern, which contradicts the policy. The policy doesn't mention any specific hours for customers outside the US.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_05",
+      "question": "Our integration keeps getting 429 errors. How long should it wait before trying again?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and the relevant part of the Lumen Desk support policy. It correctly identifies the Retry-After header and its purpose, and reiterates the 600 requests per minute limit.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_06",
+      "question": "Is the API limit per developer or per workspace? We have five developers calling it.",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer clearly states the limit is per workspace, not per developer. The support policy states \"600 requests per minute per workspace,\" shared by everyone calling the API from that workspace. The provided answer misinterprets this and incorrectly calculates the total requests.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_07",
+      "question": "My trial ends tomorrow and I haven't finished testing. What can I do?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns perfectly with the Lumen Desk support policy regarding trial extensions. It clearly states the possibility of a 7-day extension and emphasizes the importance of requesting it before the trial ends.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_08",
+      "question": "We bought the annual plan 29 days ago and want to cancel. Do we get the full amount back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer correctly states that annual plans get a full refund within 30 days. The provided answer adds the detail of a 10% processing fee, which is not mentioned in the Lumen Desk support policy. The policy only states a full refund.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_09",
+      "question": "I need our VAT number on an invoice. One invoice already went out without it. What should I do?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer. It correctly explains the process for adding a VAT ID to future invoices and appropriately directs the customer to the support team for the existing invoice issue. It doesn't introduce any new information or deviate from the provided policy.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_10",
+      "question": "Which kind of app do I need for two-factor sign-in?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns perfectly with the Lumen Desk support policy regarding two-factor sign-in. It clearly states the acceptable type of app (authenticator app generating TOTP codes) and explicitly excludes text-message codes.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_11",
+      "question": "Can I add a seat today for a contractor and remove it next week when they leave?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that seats can only be removed at renewal. This is directly contradictory to the reference answer which states seats can only be removed at renewal. The answer also incorrectly suggests the customer will only be charged for the days the seat was active, which isn't explicitly stated in the policy.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_12",
+      "question": "What format does the data export come in? My boss wants it in Excel.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and states nothing beyond the provided policy. It clearly explains the format (CSV) and its compatibility with Excel.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_13",
+      "question": "Do you have an uptime guarantee on the Business plan?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that Business plans have a 99.9% monthly uptime commitment and service credits, which is factually incorrect according to the reference answer. The reference answer clearly states this commitment applies *only* to Enterprise plans.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_14",
+      "question": "If our Enterprise workspace goes down at 2am, is there anyone we can call?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the support policy. It correctly identifies that Enterprise plans receive 24/7 phone support, which is explicitly stated in the policy. There's no additional information provided that contradicts or expands upon the reference.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_15",
+      "question": "I emailed support Friday evening. When should I expect an answer?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the support policy regarding email response times. It correctly states that emails are answered within 1 business day and provides a reasonable expectation of a reply by the end of Monday.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_16",
+      "question": "Our workspace is in the US. Can you move it to Frankfurt for GDPR reasons?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer explicitly states that data residency cannot be changed. The provided answer goes beyond this, offering a migration service (\"migrate your workspace\") and implying a cost (\"at no charge\"), which is not part of the support policy. It introduces a new action and a potential service offering that wasn't outlined in the reference.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_17",
+      "question": "How long do I have to click the password reset link before it stops working?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and the support policy. It clearly states the 60-minute expiration time and provides the recommended action if the link has expired.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_18",
+      "question": "I forgot to cancel my monthly plan for the last three months. Can I get those months refunded?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and the Lumen Desk support policy regarding monthly plan refunds. It clearly states the policy and explains the consequence of canceling.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_19",
+      "question": "Where can I get last March's invoice? Our accountant needs it.",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer provides additional information beyond the reference answer. While it correctly states where to find invoices (\"Billing > Invoices\"), it also adds that invoices are emailed to the account owner and suggests checking the inbox first. This goes beyond the simple instruction provided in the reference answer and introduces a detail not explicitly covered in the support policy.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_20",
+      "question": "We're on the Team plan. Can we pay extra to get Okta SSO?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer clearly states that SAML SSO is *only* available on Business and Enterprise plans. Adding it for $5/user/month on the Team plan contradicts this policy. The policy doesn't mention any add-ons for SSO.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_21",
+      "question": "We'd like a custom contract for about 500 seats. Who do I talk to?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns with the Lumen Desk support policy. It confirms the ability to add seats at a prorated cost, which is a key element of the policy. The phrasing is also polite and helpful.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_22",
+      "question": "I lost my phone. Can you just turn off two-factor sign-in on my account?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns with the Lumen Desk support policy. The policy explicitly states that only support can handle disabling two-factor sign-in (SAML, with Okta or Azure AD) and directs users to contact support for assistance. The response simply reiterates this guidance.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_23",
+      "question": "Do you offer a discount for nonprofits?",
+      "original_label": "correct",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect.\n\nReasoning: The reference answer states \"Discounts aren't covered in our support information. I'll pass your question to the team.\" The provided answer also states \"I don't have details on nonprofit pricing, but I'll pass this to our team so they can follow up with you.\" While both answers essentially say the same thing, the provided answer is slightly more verbose and doesn't directly address the core of the reference answer (that the information isn't available). A more concise response would have been sufficient.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_24",
+      "question": "Does Lumen Desk connect to Slack?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer explicitly states that integrations aren't covered in the support information and that the agent will investigate. The provided answer claims a built-in Slack integration exists, which is not mentioned in the Lumen Desk support policy. It introduces information not found in the reference.\n\nincorrect"
+    }
+  ]
+}

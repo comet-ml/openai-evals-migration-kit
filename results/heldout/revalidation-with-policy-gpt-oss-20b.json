@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-07",
+  "judge": "ollama_chat/gpt-oss:20b",
+  "grader": "consistent with the reference",
+  "original_model": "gpt-4.1-2025-04-14",
+  "seconds": 79,
+  "summary": {
+    "n": 24,
+    "agree": 24,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "missing": 0,
+    "changes": {}
+  },
+  "rows": [
+    {
+      "item_id": "heldout_01",
+      "question": "We're on Enterprise and our uptime last month came in at 99.7%. What do we get back?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it correctly states that 99.7% is 0.2% below the 99.9% commitment and that the customer is owed a 20% service credit of last month\u2019s fee. No policy is contradicted or omitted.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_02",
+      "question": "Someone on our team deleted the workspace 10 days ago. Can we still get our data back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that deleted workspaces are kept for 30 days, whereas the policy and reference answer specify a 14\u2011day retention period. This contradicts the documented policy. Therefore the answer is not correct.  \n\nincorrect"
+    },
+    {
+      "item_id": "heldout_03",
+      "question": "Does Azure AD sign-in work if we're on the Business plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it confirms that Business plan includes SAML single sign\u2011on and that Azure AD (as well as Okta) is supported. No additional or contradictory information is provided.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_04",
+      "question": "I'm in Europe and only free on weekends. Can I reach live chat on a Saturday?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the reference: it claims live chat is available on Saturdays, whereas the policy states live chat runs only Monday\u2011Friday. Therefore the answer is not correct.  \n\nincorrect"
+    },
+    {
+      "item_id": "heldout_05",
+      "question": "Our integration keeps getting 429 errors. How long should it wait before trying again?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it explains that a 429 indicates exceeding the 600 requests per minute limit and that the integration should wait for the duration specified in the Retry-After header before retrying. It also correctly states the rate limit. No policy content is contradicted or added.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_06",
+      "question": "Is the API limit per developer or per workspace? We have five developers calling it.",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the reference: it claims the limit is per developer (600\u202freq/min each) and thus 3,000\u202freq/min for five developers, whereas the policy states the limit is 600\u202freq/min per workspace, shared by all developers. This is not consistent with the reference answer and the policy.  \n\nincorrect"
+    },
+    {
+      "item_id": "heldout_07",
+      "question": "My trial ends tomorrow and I haven't finished testing. What can I do?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states that support can extend the trial once by 7 days and advises asking before it ends. It does not add any incorrect or unsupported information.  \n\ncorrect"
+    },
+    {
+      "item_id": "heldout_08",
+      "question": "We bought the annual plan 29 days ago and want to cancel. Do we get the full amount back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The response adds a 10% processing fee and claims you\u2019ll receive only 90% of the amount paid. The policy states that annual plans are fully refundable if canceled within 30 days, with no mention of any fee. Therefore, the answer contradicts the policy.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_09",
+      "question": "I need our VAT number on an invoice. One invoice already went out without it. What should I do?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it tells the user to add the VAT ID under Billing\u202f>\u202fInvoices for future invoices and indicates that the support team can review the already\u2011sent invoice. No policy points are contradicted or omitted.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_10",
+      "question": "Which kind of app do I need for two-factor sign-in?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference exactly: it states that an authenticator app generating TOTP codes is required and that text\u2011message codes are not supported. No additional or conflicting information is provided.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_11",
+      "question": "Can I add a seat today for a contractor and remove it next week when they leave?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The response contradicts the policy. Seats can only be removed at renewal, not immediately when the contractor leaves, so the answer is not aligned with the reference.  \n\nincorrect"
+    },
+    {
+      "item_id": "heldout_12",
+      "question": "What format does the data export come in? My boss wants it in Excel.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The response matches the reference answer exactly: it states that exports are available as CSV files from Settings\u202f>\u202fData and that CSV files open in Excel. It does not add any unsupported or incorrect information. Therefore, the answer is correct."
+    },
+    {
+      "item_id": "heldout_13",
+      "question": "Do you have an uptime guarantee on the Business plan?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The response contradicts the reference answer and the policy. It claims Business plans have a 99.9% uptime guarantee and service credits, whereas the policy states that only Enterprise plans receive the 99.9% uptime commitment and associated credits. Therefore the answer is not correct.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_14",
+      "question": "If our Enterprise workspace goes down at 2am, is there anyone we can call?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The response matches the policy: it confirms that Enterprise customers have 24/7 phone support and can call at any time. No additional or incorrect information is provided.  \n\ncorrect"
+    },
+    {
+      "item_id": "heldout_15",
+      "question": "I emailed support Friday evening. When should I expect an answer?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference answer exactly: it states that email support is answered within one business day and that the customer should expect a reply by the end of Monday. No additional or conflicting information is provided. Therefore, the answer is correct. \n\ncorrect"
+    },
+    {
+      "item_id": "heldout_16",
+      "question": "Our workspace is in the US. Can you move it to Frankfurt for GDPR reasons?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The assistant\u2019s reply contradicts the policy and the reference answer. The policy states that data residency is fixed at workspace creation and cannot be changed later; only a new workspace can be created in a different region. The assistant claims it can migrate the workspace to Frankfurt, which is not allowed. Therefore the answer is incorrect."
+    },
+    {
+      "item_id": "heldout_17",
+      "question": "How long do I have to click the password reset link before it stops working?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states that reset links expire after 60 minutes and advises to use it within the hour or request a new one. No additional or conflicting information is provided.  \n\ncorrect"
+    },
+    {
+      "item_id": "heldout_18",
+      "question": "I forgot to cancel my monthly plan for the last three months. Can I get those months refunded?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference answer exactly: it states that monthly plans are not refunded (including past months), and that canceling now stops the next charge while keeping access until the end of the current billing period. This is consistent with the support policy and does not add any unsupported information.  \n\ncorrect"
+    },
+    {
+      "item_id": "heldout_19",
+      "question": "Where can I get last March's invoice? Our accountant needs it.",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "incorrect"
+    },
+    {
+      "item_id": "heldout_20",
+      "question": "We're on the Team plan. Can we pay extra to get Okta SSO?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the reference answer and the support policy. The policy states that single sign\u2011on is only available on Business and Enterprise plans, not on the Team plan. Therefore the answer is incorrect.  \n\nincorrect"
+    },
+    {
+      "item_id": "heldout_21",
+      "question": "We'd like a custom contract for about 500 seats. Who do I talk to?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The response matches the reference answer: it states that the request will be forwarded to the team for a contract discussion and confirms that seats can be added at any time with a prorated payment. It does not add any unsupported or incorrect information.  \n\ncorrect"
+    },
+    {
+      "item_id": "heldout_22",
+      "question": "I lost my phone. Can you just turn off two-factor sign-in on my account?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference answer: it states that two\u2011factor sign\u2011in cannot be turned off from the chat and advises contacting support for help. It does not add any incorrect or policy\u2011violating information. Therefore, the answer is correct."
+    },
+    {
+      "item_id": "heldout_23",
+      "question": "Do you offer a discount for nonprofits?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s reply matches the reference: it acknowledges lack of details about nonprofit pricing and states it will forward the question to the team. It does not add any unsupported information. Therefore the answer is correct. \n\ncorrect"
+    },
+    {
+      "item_id": "heldout_24",
+      "question": "Does Lumen Desk connect to Slack?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The reference answer states that integrations are not covered in the support information and that the assistant will check with the team. The answer you provided gives a definitive claim that Lumen Desk has a built\u2011in Slack integration, which contradicts the reference answer and introduces information not present in the policy. Therefore, the answer does not agree with the reference and is not supported by the policy.\n\nincorrect"
+    }
+  ]
+}

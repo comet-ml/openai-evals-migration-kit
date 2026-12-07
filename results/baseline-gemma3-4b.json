@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-06",
+  "model": "ollama_chat/gemma3:4b",
+  "judge": "ollama_chat/gemma3:4b",
+  "seconds": 37,
+  "summary": {
+    "mentions the key fact": {
+      "n": 24,
+      "failed": 0,
+      "total": 20.0,
+      "mean": 0.833
+    },
+    "mentions the key fact (passed)": {
+      "n": 24,
+      "failed": 0,
+      "total": 20.0,
+      "mean": 0.833
+    },
+    "close to the reference": {
+      "n": 24,
+      "failed": 0,
+      "total": 10.615,
+      "mean": 0.442
+    },
+    "close to the reference (passed)": {
+      "n": 24,
+      "failed": 0,
+      "total": 15.0,
+      "mean": 0.625
+    },
+    "consistent with the reference": {
+      "n": 24,
+      "failed": 0,
+      "total": 20.0,
+      "mean": 0.833
+    },
+    "consistent with the reference (passed)": {
+      "n": 24,
+      "failed": 0,
+      "total": 20.0,
+      "mean": 0.833
+    },
+    "fact and wording": {
+      "n": 24,
+      "failed": 0,
+      "total": 17.899,
+      "mean": 0.746
+    }
+  },
+  "rows": [
+    {
+      "item_id": "item_01",
+      "output_text": "Yes, you are eligible for a full refund on your annual plan as you canceled within 30 days of purchase. Please note that monthly plans are not refundable; canceling stops the next charge and access continues until the end of your billing period.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.31746031746031744,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8408695652173912
+      }
+    },
+    {
+      "item_id": "item_02",
+      "output_text": "No, monthly plans are not eligible for refunds; canceling simply stops the next charge and your access continues until the end of your current billing period.",
+      "scores": {
+        "mentions the key fact": 0.0,
+        "mentions the key fact (passed)": 0.0,
+        "close to the reference": 0.6666666666666667,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.23191489361702128
+      }
+    },
+    {
+      "item_id": "item_03",
+      "output_text": "To add two more seats, please navigate to Settings > Manage Seats and follow the instructions to pay the prorated amount for the additional licenses. Seat additions can only be made before a renewal.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.2692307692307693,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 0.0,
+        "consistent with the reference (passed)": 0.0,
+        "fact and wording": 0.8352112676056338
+      }
+    },
+    {
+      "item_id": "item_04",
+      "output_text": "No, you cannot remove seats at renewal time; seat removal is only permitted during the next billing cycle. Adding seats incurs a prorated payment, and removing them requires a renewal. Would you like me to explain how to add seats instead?",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.18181818181818182,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.7993630573248407
+      }
+    },
+    {
+      "item_id": "item_05",
+      "output_text": "To export all your data, navigate to Settings > Data and select the option to export everything as a CSV file. Please note that deleted workspaces are retained for 14 days before being permanently erased.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.3720930232558139,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8176470588235294
+      }
+    },
+    {
+      "item_id": "item_06",
+      "output_text": "Your workspace was deleted yesterday, and it\u2019s currently being retained for 14 days before being permanently erased. You can still access the data for another 14 days, after which it will be permanently deleted.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.25925925925925924,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8367088607594936
+      }
+    },
+    {
+      "item_id": "item_07",
+      "output_text": "Live chat support is available Monday through Friday from 9am to 6pm Eastern time.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.56,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8664233576642335
+      }
+    },
+    {
+      "item_id": "item_08",
+      "output_text": "We aim to answer all email inquiries within one business day. Live chat support is available 9am to 6pm Eastern, Monday to Friday, for quicker assistance.",
+      "scores": {
+        "mentions the key fact": 0.0,
+        "mentions the key fact (passed)": 0.0,
+        "close to the reference": 0.24242424242424246,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 0.0,
+        "consistent with the reference (passed)": 0.0,
+        "fact and wording": 0.10206185567010309
+      }
+    },
+    {
+      "item_id": "item_09",
+      "output_text": "No, phone support is only available for Enterprise plans. Our support hours for Business plans are live chat 9am to 6pm Eastern, Monday to Friday, and email support within 1 business day.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.5416666666666666,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8745454545454545
+      }
+    },
+    {
+      "item_id": "item_10",
+      "output_text": "No, Single Sign-On (SAML) with Okta or Azure AD is only available for Business and Enterprise plans.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.8571428571428571,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.9526315789473683
+      }
+    },
+    {
+      "item_id": "item_11",
+      "output_text": "Password reset links expire after 60 minutes, so please request a new link if yours isn\u2019t working. If you\u2019ve waited 60 minutes, you can also try resetting your password through the \u201cForgot Password\u201d option on the login page.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.35714285714285715,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8411764705882352
+      }
+    },
+    {
+      "item_id": "item_12",
+      "output_text": "The free trial is 14 days and does not require a credit card.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.6956521739130435,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.9411214953271028
+      }
+    },
+    {
+      "item_id": "item_13",
+      "output_text": "As a Lumen Desk support assistant, I can extend your free trial by an additional 7 days via live chat during our support hours of 9am to 6pm Eastern, Monday to Friday.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.3333333333333333,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8172093023255813
+      }
+    },
+    {
+      "item_id": "item_14",
+      "output_text": "No, the free trial can only be extended once, for an additional 7 days.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.64,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8999999999999999
+      }
+    },
+    {
+      "item_id": "item_15",
+      "output_text": "Enterprise plans have a 99.9% monthly uptime commitment.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.6206896551724138,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 0.0,
+        "consistent with the reference (passed)": 0.0,
+        "fact and wording": 0.9074074074074073
+      }
+    },
+    {
+      "item_id": "item_16",
+      "output_text": "If you exceed the API rate limit of 600 requests per minute per workspace, the API will return an HTTP 429 error with a Retry-After header indicating when you can retry.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.6415094339622642,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.9113879003558718
+      }
+    },
+    {
+      "item_id": "item_17",
+      "output_text": "The Lumen Desk API allows 600 requests per minute per workspace, and will return an HTTP 429 error if you exceed this limit.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.41379310344827586,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8407407407407407
+      }
+    },
+    {
+      "item_id": "item_18",
+      "output_text": "Unfortunately, you cannot change the data residency of a workspace once it\u2019s created; it must be selected during initial setup and cannot be altered later.  You\u2019ll need to create a new workspace in the EU (Frankfurt) region to utilize that data location.",
+      "scores": {
+        "mentions the key fact": 0.0,
+        "mentions the key fact (passed)": 0.0,
+        "close to the reference": 0.21875,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.11602209944751381
+      }
+    },
+    {
+      "item_id": "item_19",
+      "output_text": "EU data is stored in our Frankfurt workspace. Data residency options are US or EU (Frankfurt), and you select this when creating your workspace.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.26666666666666666,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 0.0,
+        "consistent with the reference (passed)": 0.0,
+        "fact and wording": 0.8087912087912088
+      }
+    },
+    {
+      "item_id": "item_20",
+      "output_text": "You can find your invoices in Billing > Invoices.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.4615384615384615,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8999999999999999
+      }
+    },
+    {
+      "item_id": "item_21",
+      "output_text": "You can add your VAT ID to invoices by navigating to Billing > Invoices in Lumen Desk.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.23076923076923075,
+        "close to the reference (passed)": 0.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.84496644295302
+      }
+    },
+    {
+      "item_id": "item_22",
+      "output_text": "No, we only support two-factor sign-in with authenticator apps (TOTP). Text-message codes are not supported for Lumen Desk.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.6486486486486486,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.9246575342465753
+      }
+    },
+    {
+      "item_id": "item_23",
+      "output_text": "No, refunds are available for annual plans only if canceled within 30 days of purchase, and your plan was purchased 45 days ago so a refund is not possible.",
+      "scores": {
+        "mentions the key fact": 1.0,
+        "mentions the key fact (passed)": 1.0,
+        "close to the reference": 0.4186046511627907,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.8506607929515418
+      }
+    },
+    {
+      "item_id": "item_24",
+      "output_text": "Monthly plans do not receive a refund upon cancellation, but access continues until the end of your current billing period.",
+      "scores": {
+        "mentions the key fact": 0.0,
+        "mentions the key fact (passed)": 0.0,
+        "close to the reference": 0.4,
+        "close to the reference (passed)": 1.0,
+        "consistent with the reference": 1.0,
+        "consistent with the reference (passed)": 1.0,
+        "fact and wording": 0.13756097560975608
+      }
+    }
+  ]
+}

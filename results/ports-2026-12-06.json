@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-06",
+  "variants": 18,
+  "counts": {
+    "one to one": 9,
+    "wrapper": 6,
+    "no direct equivalent": 3
+  },
+  "scored": 18,
+  "rows": [
+    {
+      "grader": "string_check",
+      "variant": "eq",
+      "opik": "Equals(case_sensitive=True)",
+      "ports": "one to one",
+      "note": "Opik's Equals ignores case by default; OpenAI's eq doesn't",
+      "scored": true,
+      "scores": {
+        "string_check:eq": 0.0,
+        "string_check:eq (passed)": 0.0
+      },
+      "error": null
+    },
+    {
+      "grader": "string_check",
+      "variant": "ne",
+      "opik": "1 - Equals(case_sensitive=True)",
+      "ports": "wrapper",
+      "note": "no 'not equal' metric; invert Equals",
+      "scored": true,
+      "scores": {
+        "string_check:ne": 1.0,
+        "string_check:ne (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "string_check",
+      "variant": "like",
+      "opik": "Contains(case_sensitive=True)",
+      "ports": "one to one",
+      "note": "Contains ignores case by default",
+      "scored": true,
+      "scores": {
+        "string_check:like": 1.0,
+        "string_check:like (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "string_check",
+      "variant": "ilike",
+      "opik": "Contains()",
+      "ports": "one to one",
+      "note": "",
+      "scored": true,
+      "scores": {
+        "string_check:ilike": 1.0,
+        "string_check:ilike (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "bleu",
+      "opik": "SentenceBLEU",
+      "ports": "one to one",
+      "note": "OpenAI doesn't publish its BLEU settings; Opik uses 4-grams, smoothing method1",
+      "scored": true,
+      "scores": {
+        "text_similarity:bleu": 0.678,
+        "text_similarity:bleu (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "gleu",
+      "opik": "GLEU",
+      "ports": "one to one",
+      "note": "",
+      "scored": true,
+      "scores": {
+        "text_similarity:gleu": 0.696,
+        "text_similarity:gleu (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "meteor",
+      "opik": "METEOR",
+      "ports": "one to one",
+      "note": "downloads NLTK wordnet on first use",
+      "scored": true,
+      "scores": {
+        "text_similarity:meteor": 0.857,
+        "text_similarity:meteor (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "rouge_1",
+      "opik": "ROUGE(rouge_type='rouge1')",
+      "ports": "one to one",
+      "note": "F-measure",
+      "scored": true,
+      "scores": {
+        "text_similarity:rouge_1": 0.917,
+        "text_similarity:rouge_1 (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "rouge_2",
+      "opik": "ROUGE(rouge_type='rouge2')",
+      "ports": "one to one",
+      "note": "F-measure",
+      "scored": true,
+      "scores": {
+        "text_similarity:rouge_2": 0.818,
+        "text_similarity:rouge_2 (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "rouge_l",
+      "opik": "ROUGE(rouge_type='rougeL')",
+      "ports": "one to one",
+      "note": "F-measure",
+      "scored": true,
+      "scores": {
+        "text_similarity:rouge_l": 0.917,
+        "text_similarity:rouge_l (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "rouge_3",
+      "opik": "rouge_score library, rouge3",
+      "ports": "wrapper",
+      "note": "Opik's ROUGE takes rouge1, rouge2, rougeL, rougeLsum only",
+      "scored": true,
+      "scores": {
+        "text_similarity:rouge_3": 0.7,
+        "text_similarity:rouge_3 (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "rouge_4",
+      "opik": "rouge_score library, rouge4",
+      "ports": "wrapper",
+      "note": "same",
+      "scored": true,
+      "scores": {
+        "text_similarity:rouge_4": 0.556,
+        "text_similarity:rouge_4 (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "rouge_5",
+      "opik": "rouge_score library, rouge5",
+      "ports": "wrapper",
+      "note": "same",
+      "scored": true,
+      "scores": {
+        "text_similarity:rouge_5": 0.375,
+        "text_similarity:rouge_5 (passed)": 0.0
+      },
+      "error": null
+    },
+    {
+      "grader": "text_similarity",
+      "variant": "fuzzy_match",
+      "opik": "LevenshteinRatio (approximate)",
+      "ports": "no direct equivalent",
+      "note": "OpenAI doesn't say which fuzzy ratio it used; scores can differ",
+      "scored": true,
+      "scores": {
+        "text_similarity:fuzzy_match": 0.906,
+        "text_similarity:fuzzy_match (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "label_model",
+      "variant": "-",
+      "opik": "LabelJudge (this kit) on any LiteLLM model",
+      "ports": "no direct equivalent",
+      "note": "a different judge model gives different labels: re-validate",
+      "scored": true,
+      "scores": {
+        "label_model": 1.0,
+        "label_model (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "score_model",
+      "variant": "-",
+      "opik": "ScoreJudge (this kit) on any LiteLLM model",
+      "ports": "no direct equivalent",
+      "note": "same; re-validate",
+      "scored": true,
+      "scores": {
+        "score_model": 0.8,
+        "score_model (passed)": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "python",
+      "variant": "-",
+      "opik": "PythonGrader (this kit) runs grade(sample, item)",
+      "ports": "wrapper",
+      "note": "runs in your process with your packages, not OpenAI's sandbox",
+      "scored": true,
+      "scores": {
+        "python": 1.0
+      },
+      "error": null
+    },
+    {
+      "grader": "multi",
+      "variant": "-",
+      "opik": "MultiGrader (this kit) evaluates calculate_output",
+      "ports": "wrapper",
+      "note": "Opik's AggregatedMetric needs the formula as a Python function",
+      "scored": true,
+      "scores": {
+        "multi": 0.958
+      },
+      "error": null
+    }
+  ]
+}

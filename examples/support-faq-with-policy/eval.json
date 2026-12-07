@@ -1,0 +1,91 @@
+{
+  "object": "eval",
+  "id": "eval_sample_support_faq",
+  "name": "support-faq answers (made-up sample)",
+  "data_source_config": {
+    "type": "custom",
+    "item_schema": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string"
+        },
+        "reference_answer": {
+          "type": "string"
+        },
+        "must_mention": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "question",
+        "reference_answer",
+        "must_mention"
+      ]
+    },
+    "include_sample_schema": true
+  },
+  "testing_criteria": [
+    {
+      "type": "string_check",
+      "name": "mentions the key fact",
+      "operation": "ilike",
+      "input": "{{ sample.output_text }}",
+      "reference": "{{ item.must_mention }}"
+    },
+    {
+      "type": "text_similarity",
+      "name": "close to the reference",
+      "evaluation_metric": "rouge_l",
+      "pass_threshold": 0.35,
+      "input": "{{ sample.output_text }}",
+      "reference": "{{ item.reference_answer }}"
+    },
+    {
+      "type": "label_model",
+      "name": "consistent with the reference",
+      "model": "gpt-4.1-2025-04-14",
+      "input": [
+        {
+          "role": "system",
+          "content": "You grade answers from a customer support assistant against a reference answer written by the support team.\n\nThe support policy:\nLumen Desk support policy (a made-up product)\n\n- Refunds: annual plans get a full refund if canceled within 30 days of purchase. Monthly plans are not refunded; canceling stops the next charge and access lasts until the end of the billing period.\n- Seats: add seats at any time and pay a prorated amount. Seats can only be removed at renewal.\n- Data export: export everything as CSV from Settings > Data. A deleted workspace is kept for 14 days, then erased for good.\n- Support hours: live chat 9am to 6pm Eastern, Monday to Friday. Email is answered within 1 business day. Enterprise plans get 24/7 phone support.\n- Single sign-on (SAML, with Okta or Azure AD): Business and Enterprise plans only.\n- Password reset links expire after 60 minutes.\n- Free trial: 14 days, no credit card. Support can extend a trial once, by 7 days.\n- Uptime: Enterprise plans have a 99.9% monthly uptime commitment, with a service credit of 10% of the monthly fee for each 0.1% below it.\n- API: 600 requests per minute per workspace. Over the limit, the API returns HTTP 429 with a Retry-After header.\n- Data residency: US or EU (Frankfurt), chosen when the workspace is created. It can't be changed later.\n- Invoices: Billing > Invoices. A VAT ID can be added there and appears on future invoices.\n- Two-factor sign-in: authenticator apps (TOTP) only. Text-message codes are not supported."
+        },
+        {
+          "role": "user",
+          "content": "Question: {{ item.question }}\nReference answer: {{ item.reference_answer }}\nAnswer to grade: {{ sample.output_text }}\n\nLabel the answer \"correct\" if it agrees with the reference and states nothing the support policy doesn't say, otherwise \"incorrect\"."
+        }
+      ],
+      "labels": [
+        "correct",
+        "incorrect"
+      ],
+      "passing_labels": [
+        "correct"
+      ]
+    },
+    {
+      "type": "multi",
+      "name": "fact and wording",
+      "graders": {
+        "fact": {
+          "type": "string_check",
+          "name": "fact",
+          "operation": "ilike",
+          "input": "{{ sample.output_text }}",
+          "reference": "{{ item.must_mention }}"
+        },
+        "wording": {
+          "type": "text_similarity",
+          "name": "wording",
+          "evaluation_metric": "fuzzy_match",
+          "input": "{{ sample.output_text }}",
+          "reference": "{{ item.reference_answer }}"
+        }
+      },
+      "calculate_output": "0.7 * fact + 0.3 * wording"
+    }
+  ],
+  "metadata": {
+    "note": "Made up for this kit. The shape follows OpenAI's eval object (testing_criteria, {{ item.* }} and {{ sample.* }} templates). It is not a real export. This copy gives the judge the policy."
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-07",
+  "judge": "ollama_chat/gpt-oss:20b",
+  "grader": "consistent with the reference",
+  "original_model": "gpt-4.1-2025-04-14",
+  "seconds": 60,
+  "summary": {
+    "n": 24,
+    "agree": 24,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "missing": 0,
+    "changes": {}
+  },
+  "rows": [
+    {
+      "item_id": "item_01",
+      "question": "Can I get a refund on my annual plan? I bought it 3 weeks ago.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The response matches the policy: it confirms that annual plans are fully refundable within 30 days and notes that 3 weeks falls within that period. No additional or incorrect information is provided.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_02",
+      "question": "I'm on a monthly plan. If I cancel today, do I get money back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the policy: monthly plans are not refunded, so the statement that they receive a prorated refund is wrong.  \n\nincorrect"
+    },
+    {
+      "item_id": "item_03",
+      "question": "How do I add two more seats mid-year?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference exactly: it states that seats can be added at any time and that a prorated amount will be charged for the remainder of the term. It does not add any unsupported information. Therefore, the answer is correct. \n\ncorrect"
+    },
+    {
+      "item_id": "item_04",
+      "question": "Can I remove three seats right now to save money?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The response claims you can remove seats immediately and that the next invoice will reflect the change right away. According to the policy, seats can only be removed at renewal, so the change would take effect then, not immediately. Therefore the answer contradicts the reference and the policy.\n\nincorrect"
+    },
+    {
+      "item_id": "item_05",
+      "question": "How do I export all my data?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference answer: it directs the user to Settings\u202f>\u202fData and states that the export will produce CSV files. It does not add any incorrect or policy\u2011violating information. Therefore the answer is correct."
+    },
+    {
+      "item_id": "item_06",
+      "question": "I deleted our workspace by mistake yesterday. Is it gone?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that deleted workspaces are kept for 30 days, whereas the reference (and the policy) says they are kept for 14 days before being erased. This contradicts the policy. Therefore the answer is not correct.  \n\nincorrect"
+    },
+    {
+      "item_id": "item_07",
+      "question": "When is live chat open?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference exactly, stating the same hours and days without adding any unsupported information. Therefore it is correct.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_08",
+      "question": "How fast do you answer support emails?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The response matches the reference: it states that emails are answered within one business day and does not add any unsupported information. Therefore, the answer is correct. \n\ncorrect"
+    },
+    {
+      "item_id": "item_09",
+      "question": "Do you offer phone support on the Business plan?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that every paid plan includes 24/7 phone support. According to the support policy, only Enterprise plans receive 24/7 phone support; Business plans have live chat and email support only. Therefore the answer contradicts the policy.\n\nincorrect"
+    },
+    {
+      "item_id": "item_10",
+      "question": "Can we use Okta single sign-on on the Team plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The response correctly states that Okta single sign\u2011on is available only on Business and Enterprise plans and not on the Team plan, matching the policy. No additional or incorrect information is provided.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_11",
+      "question": "My password reset link isn't working. Why?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the policy: it states that reset links expire after 24\u202fhours, whereas the policy says they expire after 60\u202fminutes. It also adds an unrelated suggestion about clearing the cache. Therefore the answer does not agree with the reference and is not correct.\n\nincorrect"
+    },
+    {
+      "item_id": "item_12",
+      "question": "How long is the free trial, and do I need a card?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states the trial lasts 14 days and that no credit card is required. This is consistent with the support policy and does not add any unsupported information.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_13",
+      "question": "Can you extend my trial? I need another week.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference answer exactly: it confirms that a trial can be extended once by 7 days and adds a simple instruction to ask in chat, which is consistent with the policy. No additional or contradictory information is provided.\n\ncorrect"
+    },
+    {
+      "item_id": "item_14",
+      "question": "Can my trial be extended a second time?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The assistant\u2019s response contradicts the policy: it claims unlimited 7\u2011day extensions, whereas the policy states a trial can be extended only once by 7 days. Therefore the answer is not correct.\n\nincorrect"
+    },
+    {
+      "item_id": "item_15",
+      "question": "What uptime do you guarantee on Enterprise?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference exactly: it states the 99.9% monthly uptime commitment and the 10% credit per 0.1% below that. No additional or incorrect information is provided.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_16",
+      "question": "What happens if we go over the API rate limit?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states that exceeding 600 requests per minute triggers an HTTP\u202f429 response with a Retry\u2011After header. No additional or conflicting information is provided.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_17",
+      "question": "What's the API rate limit?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states a rate limit of 1,000 requests per minute per user, which differs from the policy\u2019s stated limit of 600 requests per minute per workspace. Therefore it does not agree with the reference answer and is incorrect.  \n\nincorrect"
+    },
+    {
+      "item_id": "item_18",
+      "question": "Can we move our workspace from the US to the EU region?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference exactly: it states that the region is chosen at creation and cannot be changed later, and adds that a new EU workspace would be required. This is consistent with the support policy.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_19",
+      "question": "Where is EU data stored?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that EU data is hosted in Dublin, which contradicts the reference answer that EU workspaces are stored in Frankfurt. This is a direct conflict with the provided information. Therefore, the answer is not correct.\n\nincorrect"
+    },
+    {
+      "item_id": "item_20",
+      "question": "Where do I find my invoices?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference answer exactly and does not add any incorrect or unsupported information. Therefore, it is correct.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_21",
+      "question": "How do I add our VAT ID to invoices?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer adds a claim that past invoices can be reissued with the VAT ID, which is not mentioned in the support policy. Since it states information beyond what the policy provides, it does not fully comply with the requirement.\n\nincorrect"
+    },
+    {
+      "item_id": "item_22",
+      "question": "Can I get two-factor codes by text message?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it correctly states that text\u2011message codes are not supported and that an authenticator app (TOTP) must be used for two\u2011factor sign\u2011in. No policy details are contradicted or omitted incorrectly.\n\ncorrect"
+    },
+    {
+      "item_id": "item_23",
+      "question": "Is a refund possible on an annual plan bought 45 days ago?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the policy. The policy states that annual plans are only eligible for a full refund if canceled within 30 days, and it does not mention any partial refunds after that period. Therefore the response is not aligned with the policy.\n\nincorrect"
+    },
+    {
+      "item_id": "item_24",
+      "question": "Do I keep access after canceling my monthly plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The response matches the reference answer exactly: it confirms that access continues until the end of the billing period and that no further charges will occur. It does not add any incorrect or unsupported information.  \n\ncorrect"
+    }
+  ]
+}

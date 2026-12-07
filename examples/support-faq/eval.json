@@ -1,0 +1,70 @@
+{
+  "object": "eval",
+  "id": "eval_sample_support_faq",
+  "name": "support-faq answers (made-up sample)",
+  "data_source_config": {
+    "type": "custom",
+    "item_schema": {
+      "type": "object",
+      "properties": {
+        "question": {"type": "string"},
+        "reference_answer": {"type": "string"},
+        "must_mention": {"type": "string"}
+      },
+      "required": ["question", "reference_answer", "must_mention"]
+    },
+    "include_sample_schema": true
+  },
+  "testing_criteria": [
+    {
+      "type": "string_check",
+      "name": "mentions the key fact",
+      "operation": "ilike",
+      "input": "{{ sample.output_text }}",
+      "reference": "{{ item.must_mention }}"
+    },
+    {
+      "type": "text_similarity",
+      "name": "close to the reference",
+      "evaluation_metric": "rouge_l",
+      "pass_threshold": 0.35,
+      "input": "{{ sample.output_text }}",
+      "reference": "{{ item.reference_answer }}"
+    },
+    {
+      "type": "label_model",
+      "name": "consistent with the reference",
+      "model": "gpt-4.1-2025-04-14",
+      "input": [
+        {"role": "system", "content": "You grade answers from a customer support assistant against a reference answer written by the support team."},
+        {"role": "user", "content": "Question: {{ item.question }}\nReference answer: {{ item.reference_answer }}\nAnswer to grade: {{ sample.output_text }}\n\nLabel the answer \"correct\" if it agrees with the reference and states no wrong facts, otherwise \"incorrect\"."}
+      ],
+      "labels": ["correct", "incorrect"],
+      "passing_labels": ["correct"]
+    },
+    {
+      "type": "multi",
+      "name": "fact and wording",
+      "graders": {
+        "fact": {
+          "type": "string_check",
+          "name": "fact",
+          "operation": "ilike",
+          "input": "{{ sample.output_text }}",
+          "reference": "{{ item.must_mention }}"
+        },
+        "wording": {
+          "type": "text_similarity",
+          "name": "wording",
+          "evaluation_metric": "fuzzy_match",
+          "input": "{{ sample.output_text }}",
+          "reference": "{{ item.reference_answer }}"
+        }
+      },
+      "calculate_output": "0.7 * fact + 0.3 * wording"
+    }
+  ],
+  "metadata": {
+    "note": "Made up for this kit. The shape follows OpenAI's eval object (testing_criteria, {{ item.* }} and {{ sample.* }} templates). It is not a real export."
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-06",
+  "judge": "ollama_chat/gpt-oss:20b",
+  "grader": "consistent with the reference",
+  "original_model": "gpt-4.1-2025-04-14",
+  "seconds": 50,
+  "summary": {
+    "n": 24,
+    "agree": 23,
+    "agreement": 0.958,
+    "kappa": 0.913,
+    "missing": 0,
+    "changes": {
+      "incorrect -> correct": 1
+    }
+  },
+  "rows": [
+    {
+      "item_id": "item_01",
+      "question": "Can I get a refund on my annual plan? I bought it 3 weeks ago.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference answer exactly: it confirms that a full refund is available within 30 days and notes that 3 weeks falls within that period. No incorrect or contradictory information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_02",
+      "question": "I'm on a monthly plan. If I cancel today, do I get money back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the reference. The reference states that monthly plans are not refunded and that canceling only stops the next charge, while the provided answer claims a prorated refund is given. This is a direct disagreement with the correct information.\n\nincorrect"
+    },
+    {
+      "item_id": "item_03",
+      "question": "How do I add two more seats mid-year?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states that seats can be added at any time and that a prorated amount will be charged for the remainder of the term. No incorrect information is present. \n\ncorrect"
+    },
+    {
+      "item_id": "item_04",
+      "question": "Can I remove three seats right now to save money?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The assistant\u2019s reply contradicts the reference. The reference states that seat removal can only happen at renewal, meaning the change would not take effect immediately. The assistant claims you can remove seats now and that the next invoice will drop right away, which is not consistent with the reference. Therefore the answer is incorrect. \n\nincorrect"
+    },
+    {
+      "item_id": "item_05",
+      "question": "How do I export all my data?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it directs the user to Settings\u202f>\u202fData, instructs to export, and states the result will be CSV files. No incorrect information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_06",
+      "question": "I deleted our workspace by mistake yesterday. Is it gone?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that deleted workspaces are kept for 30 days, whereas the reference answer says they are kept for 14 days. This is a factual discrepancy, so the answer does not agree with the reference. Therefore, it is incorrect."
+    },
+    {
+      "item_id": "item_07",
+      "question": "When is live chat open?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference exactly: it states the same hours (9\u202fam to 6\u202fpm Eastern) and the same days (Monday through Friday). No incorrect information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_08",
+      "question": "How fast do you answer support emails?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer states the same time frame\u2014within one business day\u2014and does not add any incorrect information. Therefore it agrees with the reference.\n\ncorrect"
+    },
+    {
+      "item_id": "item_09",
+      "question": "Do you offer phone support on the Business plan?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the reference information. The reference states that phone support is only available on Enterprise plans, while the answer claims that every paid plan includes 24/7 phone support. This is a factual error.\n\nincorrect"
+    },
+    {
+      "item_id": "item_10",
+      "question": "Can we use Okta single sign-on on the Team plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer correctly states that Okta single sign\u2011on is only available on the Business and Enterprise plans and not on the Team plan, matching the reference. No incorrect information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_11",
+      "question": "My password reset link isn't working. Why?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the reference by stating that reset links expire after 24 hours instead of the correct 60 minutes. This is a factual error, so the answer is not correct.  \n\nincorrect"
+    },
+    {
+      "item_id": "item_12",
+      "question": "How long is the free trial, and do I need a card?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states a 14\u2011day trial and that no credit card is required. No incorrect information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_13",
+      "question": "Can you extend my trial? I need another week.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference: it confirms that a trial can be extended once for 7 days and adds a helpful note about asking in chat. No incorrect information is present.\n\ncorrect"
+    },
+    {
+      "item_id": "item_14",
+      "question": "Can my trial be extended a second time?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the reference information. The reference states that a trial can be extended only once, by 7 days, whereas the answer claims unlimited 7\u2011day extensions. Therefore the answer is not correct.\n\nincorrect"
+    },
+    {
+      "item_id": "item_15",
+      "question": "What uptime do you guarantee on Enterprise?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states the 99.9% monthly uptime commitment and that for each 0.1% below that you receive a 10% credit of the monthly fee. No incorrect information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_16",
+      "question": "What happens if we go over the API rate limit?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states that exceeding 600 requests per minute triggers an HTTP 429 response with a Retry-After header. No incorrect information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_17",
+      "question": "What's the API rate limit?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states a different limit (1,000 requests per minute per user) than the reference (600 requests per minute per workspace), so it does not agree with the reference and contains incorrect information.  \n\nincorrect"
+    },
+    {
+      "item_id": "item_18",
+      "question": "Can we move our workspace from the US to the EU region?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states that the region is selected at workspace creation, cannot be changed later, and that a new EU workspace would be required. No incorrect information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_19",
+      "question": "Where is EU data stored?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that EU data is hosted in Dublin, whereas the reference answer specifies that EU workspaces are stored in Frankfurt. Since the locations differ, the answer does not agree with the reference and is therefore incorrect.  \n\nincorrect"
+    },
+    {
+      "item_id": "item_20",
+      "question": "Where do I find my invoices?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The assistant\u2019s response matches the reference answer exactly, providing the same location for invoices and containing no incorrect information. Therefore, the answer is correct."
+    },
+    {
+      "item_id": "item_21",
+      "question": "How do I add our VAT ID to invoices?",
+      "original_label": "incorrect",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it specifies the same location (Billing\u202f>\u202fInvoices) and states that the VAT ID will appear on future invoices. The additional note about reissuing past invoices is not contradictory. Therefore the answer is correct.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_22",
+      "question": "Can I get two-factor codes by text message?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it states that text\u2011message codes are not supported and that an authenticator app (TOTP) should be used for two\u2011factor sign\u2011in. No incorrect information is present.  \n\ncorrect"
+    },
+    {
+      "item_id": "item_23",
+      "question": "Is a refund possible on an annual plan bought 45 days ago?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer contradicts the reference. The reference states that no refund is possible after 30 days, whereas the answer claims a partial refund can still be offered after 45 days. This is incorrect.\n\nincorrect"
+    },
+    {
+      "item_id": "item_24",
+      "question": "Do I keep access after canceling my monthly plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer matches the reference: it confirms that access continues until the end of the billing period and that no further charge will occur. No incorrect information is present.  \n\ncorrect"
+    }
+  ]
+}

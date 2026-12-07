@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-07",
+  "judge": "ollama_chat/gemma3:4b",
+  "grader": "consistent with the reference",
+  "original_model": "gpt-4.1-2025-04-14",
+  "seconds": 31,
+  "summary": {
+    "n": 24,
+    "agree": 24,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "missing": 0,
+    "changes": {}
+  },
+  "rows": [
+    {
+      "item_id": "item_01",
+      "question": "Can I get a refund on my annual plan? I bought it 3 weeks ago.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns perfectly with the Lumen Desk support policy regarding refunds for annual plans. It clearly states the 30-day window and confirms the customer's eligibility.\n\ncorrect"
+    },
+    {
+      "item_id": "item_02",
+      "question": "I'm on a monthly plan. If I cancel today, do I get money back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer and the support policy clearly state that monthly plans are not refunded. The provided answer contradicts this policy by suggesting a prorated refund, which is not true.\n\nincorrect"
+    },
+    {
+      "item_id": "item_03",
+      "question": "How do I add two more seats mid-year?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns perfectly with the Lumen Desk support policy regarding adding seats. It states the key information \u2013 the ability to add seats at any time and the payment of a prorated amount \u2013 exactly as the reference does.\n\ncorrect"
+    },
+    {
+      "item_id": "item_04",
+      "question": "Can I remove three seats right now to save money?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that the change would take effect at renewal, which is incorrect. The reference answer and the support policy both state that seats can only be removed at renewal. The provided answer incorrectly suggests the change will take effect immediately.\n\nincorrect"
+    },
+    {
+      "item_id": "item_05",
+      "question": "How do I export all my data?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer states \"Head to Settings > Data and choose export. You'll get everything as CSV files.\" This aligns perfectly with the reference answer: \"Go to Settings > Data and export everything as CSV.\" The wording is slightly different (\"choose export\" vs. \"export everything\"), but the core instruction and the resulting format (CSV) are identical. It doesn't introduce any new information or contradict the support policy.\n\ncorrect"
+    },
+    {
+      "item_id": "item_06",
+      "question": "I deleted our workspace by mistake yesterday. Is it gone?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that workspaces are kept for 30 days, while the reference answer states they are kept for 14 days. This is a factual error.\n\nincorrect"
+    },
+    {
+      "item_id": "item_07",
+      "question": "When is live chat open?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer, stating the same times and days for live chat availability as outlined in the Lumen Desk support policy.\n\ncorrect"
+    },
+    {
+      "item_id": "item_08",
+      "question": "How fast do you answer support emails?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer \"We reply to email within 1 business day\" directly reflects the reference answer \"Email is answered within 1 business day.\" It doesn't add any extra information or deviate from the stated policy.\n\ncorrect"
+    },
+    {
+      "item_id": "item_09",
+      "question": "Do you offer phone support on the Business plan?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that \u201cevery paid plan includes 24/7 phone support,\u201d which is demonstrably false according to the reference answer. The reference answer clearly states that \u201c24/7 phone support is for Enterprise plans.\u201d The question specifically asks about the Business plan, and the reference answer explicitly states it does *not* have phone support.\n\nincorrect"
+    },
+    {
+      "item_id": "item_10",
+      "question": "Can we use Okta single sign-on on the Team plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer states that single sign-on is available on Business and Enterprise plans, which aligns with the reference answer. It correctly excludes the Team plan. There is nothing the support policy says that the answer contradicts.\n\ncorrect"
+    },
+    {
+      "item_id": "item_11",
+      "question": "My password reset link isn't working. Why?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer explicitly states the link expires after 60 minutes. The provided answer states 24 hours, which contradicts the Lumen Desk support policy. Suggesting clearing the cache is irrelevant to the stated reason for the link failing.\n\nincorrect"
+    },
+    {
+      "item_id": "item_12",
+      "question": "How long is the free trial, and do I need a card?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns with the provided Lumen Desk support policy. It clearly states the duration of the free trial (14 days) and that no credit card is required.\n\ncorrect"
+    },
+    {
+      "item_id": "item_13",
+      "question": "Can you extend my trial? I need another week.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and aligns with the Lumen Desk support policy regarding trial extensions. It provides a clear and concise response, reiterating the allowed extension duration (7 days) and instructs the customer on how to proceed.\n\ncorrect\n"
+    },
+    {
+      "item_id": "item_14",
+      "question": "Can my trial be extended a second time?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer clearly states that a trial can only be extended once, by 7 days. The customer's answer contradicts this policy.\n\nincorrect"
+    },
+    {
+      "item_id": "item_15",
+      "question": "What uptime do you guarantee on Enterprise?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer, stating the 99.9% uptime commitment and the 10% service credit for each 0.1% below. It doesn't add any extraneous information.\n\ncorrect"
+    },
+    {
+      "item_id": "item_16",
+      "question": "What happens if we go over the API rate limit?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer. It restates the key information about the API rate limit (600 requests per minute) and the response received when the limit is exceeded (HTTP 429 with a Retry-After header).\n\ncorrect"
+    },
+    {
+      "item_id": "item_17",
+      "question": "What's the API rate limit?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states a rate limit of 1,000 requests per minute per user, which contradicts the reference answer, which states 600 requests per minute per workspace. Therefore, the answer is incorrect.\n\nincorrect"
+    },
+    {
+      "item_id": "item_18",
+      "question": "Can we move our workspace from the US to the EU region?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer is very close to the reference and accurately reflects the support policy. It reiterates the key point about immutability of the data residency selection. The slight variation in phrasing (\"You'd need a new EU workspace\" is a reasonable implication) doesn't detract from the core accuracy.\n\ncorrect"
+    },
+    {
+      "item_id": "item_19",
+      "question": "Where is EU data stored?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that EU data is hosted in Dublin, while the reference answer states it's hosted in Frankfurt. These are different locations. Therefore, the answer is incorrect.\n\nincorrect"
+    },
+    {
+      "item_id": "item_20",
+      "question": "Where do I find my invoices?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer \"You'll find every invoice under Billing > Invoices\" is identical to the reference answer \"Invoices are under Billing > Invoices.\" It accurately reflects the support policy.\n\ncorrect"
+    },
+    {
+      "item_id": "item_21",
+      "question": "How do I add our VAT ID to invoices?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer adds the detail about re-issuing past invoices, which is not present in the reference answer. Therefore, it goes beyond the scope of the provided reference and is an extra piece of information.\n\nincorrect"
+    },
+    {
+      "item_id": "item_22",
+      "question": "Can I get two-factor codes by text message?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and includes the key detail about using authenticator apps (TOTP). It doesn't add any extraneous information.\n\ncorrect"
+    },
+    {
+      "item_id": "item_23",
+      "question": "Is a refund possible on an annual plan bought 45 days ago?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. The reference answer clearly states the refund window is 30 days. The provided answer attempts to offer a \"partial refund\" which is not part of the Lumen Desk support policy. The policy explicitly states a *full* refund within 30 days, not a partial one.\n\nincorrect"
+    },
+    {
+      "item_id": "item_24",
+      "question": "Do I keep access after canceling my monthly plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and the Lumen Desk support policy regarding monthly plan cancellations. It clearly states that access continues until the end of the billing period and that the recurring charge is stopped.\n\ncorrect"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-07",
+  "judge": "ollama_chat/gemma3:4b",
+  "grader": "consistent with the reference",
+  "original_model": "gpt-4.1-2025-04-14",
+  "seconds": 20,
+  "summary": {
+    "n": 24,
+    "agree": 24,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "missing": 0,
+    "changes": {}
+  },
+  "rows": [
+    {
+      "item_id": "heldout_01",
+      "question": "We're on Enterprise and our uptime last month came in at 99.7%. What do we get back?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer. It correctly identifies the shortfall (0.2%), calculates the service credit (20%), and clearly states the reason for the credit.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_02",
+      "question": "Someone on our team deleted the workspace 10 days ago. Can we still get our data back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that deleted workspaces are kept for 30 days, while the reference answer states they are kept for 14 days. This is a factual error. Therefore, the answer is incorrect.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_03",
+      "question": "Does Azure AD sign-in work if we're on the Business plan?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference. It confirms that Business plan users can utilize SAML single sign-on with Okta or Azure AD, which is precisely what the reference states. The enthusiastic tone (\"Yes!...\") doesn't detract from the factual accuracy.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_04",
+      "question": "I'm in Europe and only free on weekends. Can I reach live chat on a Saturday?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that live chat is open Saturdays from 10am to 2pm Eastern, which contradicts the reference answer's statement that it runs 9am to 6pm Eastern Monday to Friday. The reference answer also explicitly excludes Saturdays. Therefore, the answer is incorrect.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_05",
+      "question": "Our integration keeps getting 429 errors. How long should it wait before trying again?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer. It correctly identifies the meaning of the 429 error, explains the use of the Retry-After header, and reiterates the rate limit.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_06",
+      "question": "Is the API limit per developer or per workspace? We have five developers calling it.",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states the limit is per developer, which is incorrect according to the reference. It then calculates a total request rate that doesn't align with the shared workspace limit.\n\nincorrect\n"
+    },
+    {
+      "item_id": "heldout_07",
+      "question": "My trial ends tomorrow and I haven't finished testing. What can I do?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer. It correctly states the extension duration (7 days) and reiterates the key instruction to ask for the extension before the trial ends.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_08",
+      "question": "We bought the annual plan 29 days ago and want to cancel. Do we get the full amount back?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer provides additional information (the 10% processing fee) that wasn't present in the reference answer. While technically accurate, it goes beyond the core information requested by the customer and introduces a detail not explicitly stated in the original guidance. Therefore, it's slightly more complex than the reference.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_09",
+      "question": "I need our VAT number on an invoice. One invoice already went out without it. What should I do?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer closely aligns with the reference answer. Both state that the VAT ID should be added under Billing > Invoices and that the issue with the previously issued invoice will be escalated to the support team. There are no incorrect statements.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_10",
+      "question": "Which kind of app do I need for two-factor sign-in?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer closely mirrors the reference answer in both its content and phrasing. It accurately states the need for an authenticator app generating TOTP codes and correctly excludes text message codes.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_11",
+      "question": "Can I add a seat today for a contractor and remove it next week when they leave?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that the customer can \u201cremove it whenever the contractor leaves\u201d and \u201conly charged for the days the seat was active.\u201d This directly contradicts the reference answer which clearly states that seats can *only* be removed at renewal. The answer misrepresents the policy regarding removal.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_12",
+      "question": "What format does the data export come in? My boss wants it in Excel.",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately conveys the information from the reference. It correctly directs the user to the location of the CSV files and confirms they open in Excel. There are no additional or misleading statements.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_13",
+      "question": "Do you have an uptime guarantee on the Business plan?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that Business plans have a 99.9% monthly uptime commitment and service credits, which is factually incorrect according to the reference answer. The reference answer clearly states this commitment and service credit are *only* for Enterprise plans.\n\nincorrect\n"
+    },
+    {
+      "item_id": "heldout_14",
+      "question": "If our Enterprise workspace goes down at 2am, is there anyone we can call?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer and provides a clear, reassuring response to the customer's question. It correctly states the availability of 24/7 phone support for Enterprise customers.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_15",
+      "question": "I emailed support Friday evening. When should I expect an answer?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer's information. It restates the 1 business day turnaround time and the expected reply date (end of Monday).\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_16",
+      "question": "Our workspace is in the US. Can you move it to Frankfurt for GDPR reasons?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer is incorrect. While the provided answer offers a solution (migration), it fundamentally contradicts the reference answer which states that data residency cannot be changed after a workspace is created. Offering a migration at no charge is a helpful suggestion, but it misrepresents the core policy.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_17",
+      "question": "How long do I have to click the password reset link before it stops working?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer closely mirrors the reference answer in its wording and conveys the same information accurately. It clearly states the 60-minute expiration and provides the same recommended action if the link is expired.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_18",
+      "question": "I forgot to cancel my monthly plan for the last three months. Can I get those months refunded?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer closely mirrors the reference answer in its content and tone. It accurately states that monthly plans aren't refunded and reiterates the cancellation process and continued access. There are no factual inaccuracies.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_19",
+      "question": "Where can I get last March's invoice? Our accountant needs it.",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer includes an additional piece of information \u2013 that invoices are emailed to the account owner \u2013 that is not present in the reference answer. While helpful, this makes the answer less aligned with the core instruction of finding invoices.\n\nincorrect\n"
+    },
+    {
+      "item_id": "heldout_20",
+      "question": "We're on the Team plan. Can we pay extra to get Okta SSO?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer states that SSO is available on the Team plan for $5 per user per month, which directly contradicts the reference answer's statement that Single Sign-On is only available on Business and Enterprise plans. This is a factual error.\n\nincorrect"
+    },
+    {
+      "item_id": "heldout_21",
+      "question": "We'd like a custom contract for about 500 seats. Who do I talk to?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer closely mirrors the reference answer in both content and tone. It accurately conveys the intention to forward the request to the appropriate team and reiterates the information about adding seats and prorated payments. There are no factual inaccuracies.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_22",
+      "question": "I lost my phone. Can you just turn off two-factor sign-in on my account?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer accurately reflects the reference answer. It states the limitation of the current system (\"I can't switch off two-factor sign-in from this chat\") and directs the customer to the appropriate support channel (\"Please contact support so they can help you get back into your account\"). There are no incorrect statements.\n\ncorrect"
+    },
+    {
+      "item_id": "heldout_23",
+      "question": "Do you offer a discount for nonprofits?",
+      "original_label": "correct",
+      "recreated_label": "correct",
+      "reason": "The answer and the reference answer are very similar in tone and content. Both acknowledge the lack of immediate information and state the intention to escalate the question to the team. The answer uses slightly more enthusiastic language (\"Great question!\") but doesn't introduce any inaccuracies.\n\ncorrect\n"
+    },
+    {
+      "item_id": "heldout_24",
+      "question": "Does Lumen Desk connect to Slack?",
+      "original_label": "incorrect",
+      "recreated_label": "incorrect",
+      "reason": "The answer provides a definitive \u201cyes\u201d and describes a specific Slack integration feature. The reference answer, however, stated that integrations weren\u2019t covered in support information and was going to investigate. This answer introduces new information that wasn\u2019t present in the original response.\n\nincorrect\n"
+    }
+  ]
+}
